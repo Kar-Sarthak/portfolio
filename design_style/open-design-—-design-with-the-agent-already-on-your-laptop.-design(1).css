@@ -1,0 +1,56 @@
+:root {
+  /* Colors */
+  --color-color-1: #15140f;
+  --color-color-2: #8b8676;
+  --color-color-3: #ed6f5c;
+  --color-color-4: #5a5448;
+  --color-color-5: #efe7d2;
+  --color-color-6: #2a2620;
+  --color-color-7: #f7f1de;
+  --color-color-8: #ffffff;
+
+  /* Typography */
+  --font-type-1-family: Inter;
+  --font-type-1-size: 16px;
+  --font-type-1-weight: 400;
+  --font-type-1-line-height: 24.8px;
+  --font-type-2-family: Inter Tight;
+  --font-type-2-size: 12px;
+  --font-type-2-weight: 400;
+  --font-type-2-line-height: 18.6px;
+  --font-type-2-letter-spacing: 0.48px;
+  --font-type-3-family: Inter Tight;
+  --font-type-3-size: 16px;
+  --font-type-3-weight: 400;
+  --font-type-3-line-height: 0px;
+  --font-type-3-letter-spacing: 0.48px;
+  --font-type-4-family: Inter Tight;
+  --font-type-4-size: 10.5px;
+  --font-type-4-weight: 400;
+  --font-type-4-line-height: 16.275px;
+  --font-type-4-letter-spacing: 1.89px;
+  --font-type-5-family: JetBrains Mono;
+  --font-type-5-size: 10.5px;
+  --font-type-5-weight: 400;
+  --font-type-5-line-height: 16.275px;
+
+  /* Spacing */
+  --spacing-space-1: 8px;
+  --spacing-space-2: 2px;
+  --spacing-space-3: 18px;
+  --spacing-space-4: 10px;
+  --spacing-space-5: 14px;
+  --spacing-space-6: 22px;
+  --spacing-space-7: 44px;
+  --spacing-space-8: 9px;
+  --spacing-space-9: 12px;
+  --spacing-space-10: 26px;
+
+  /* Border Radius */
+  --radius-radius-1: 999px;
+  --radius-radius-2: 2px;
+  --radius-radius-3: 4px;
+  --radius-radius-4: 18px;
+  --radius-radius-5: 12px;
+
+}

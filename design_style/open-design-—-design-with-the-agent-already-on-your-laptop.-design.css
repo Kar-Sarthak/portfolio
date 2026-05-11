@@ -1,0 +1,31 @@
+@theme {
+  /* Colors */
+  --color-color-1: #15140f;
+  --color-color-2: #8b8676;
+  --color-color-3: #ed6f5c;
+  --color-color-4: #5a5448;
+  --color-color-5: #efe7d2;
+  --color-color-6: #2a2620;
+  --color-color-7: #f7f1de;
+  --color-color-8: #ffffff;
+
+  /* Spacing */
+  --spacing-space-1: 8px;
+  --spacing-space-2: 2px;
+  --spacing-space-3: 18px;
+  --spacing-space-4: 10px;
+  --spacing-space-5: 14px;
+  --spacing-space-6: 22px;
+  --spacing-space-7: 44px;
+  --spacing-space-8: 9px;
+  --spacing-space-9: 12px;
+  --spacing-space-10: 26px;
+
+  /* Border Radius */
+  --radius-radius-1: 999px;
+  --radius-radius-2: 2px;
+  --radius-radius-3: 4px;
+  --radius-radius-4: 18px;
+  --radius-radius-5: 12px;
+
+}
